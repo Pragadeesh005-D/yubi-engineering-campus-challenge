@@ -3,8 +3,8 @@
 - **Candidate Name**: Pragadeesh
 - **Roll Number**: 2023503035
 - **College / Institution**: Madras Institute of Technology
-- **GitHub Repository URL**: [GitHub Repository URL]
-- **Commit SHA**: [Commit SHA]
+- **GitHub Repository URL**: https://github.com/Pragadeesh005-D/yubi-engineering-campus-challenge
+- **Commit SHA**: 23cb088455b4d9aa3d5e2acf67e2ab57bc89b8b2
 
 ---
 
