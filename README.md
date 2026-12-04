@@ -55,7 +55,7 @@ flowchart LR
 
 ### Local Installation (Pinned Dependencies)
 ```bash
-python -m pip install streamlit==1.68.0 pandas==2.3.2 faster-whisper==1.2.1 av==18.1.1
+python -m pip install -r requirements.txt
 ```
 
 ### Launch the Streamlit Dashboard
@@ -117,10 +117,10 @@ Measured locally (`seed=42`, `size=500`, `workers=4`, SQLite WAL persistence):
 
 | Metric | Measured Value |
 | :--- | :--- |
-| Total Wall Time | `0.543 s` |
-| Throughput | `920.77 calls/sec` |
-| Average Latency | `0.3194 ms` |
-| P50 / P95 / Max Latency | `0.2768 ms` / `0.6223 ms` / `1.5442 ms` |
+| Total Wall Time | `0.2149 s` |
+| Throughput | `2326.83 calls/sec` |
+| Average Latency | `0.1346 ms` |
+| P50 / P95 / Max Latency | `0.1264 ms` / `0.2184 ms` / `0.4002 ms` |
 | Precision / Recall / F1 / Accuracy | `1.0` / `1.0` / `1.0` / `1.0` |
 | Invariant Failures | `0` |
 

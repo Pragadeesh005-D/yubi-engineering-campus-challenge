@@ -7,12 +7,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-RUN pip install --no-cache-dir \
-    streamlit==1.68.0 \
-    altair==6.3.0 \
-    pandas==2.3.2 \
-    faster-whisper==1.2.1 \
-    av==18.1.1
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY src/ /app/src/
 COPY tests/ /app/tests/
