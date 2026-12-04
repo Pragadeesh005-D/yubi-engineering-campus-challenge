@@ -4,7 +4,7 @@
 - **Roll Number**: 2023503035
 - **College / Institution**: Madras Institute of Technology
 - **GitHub Repository URL**: https://github.com/Pragadeesh005-D/yubi-engineering-campus-challenge
-- **Commit SHA**: 23cb088455b4d9aa3d5e2acf67e2ab57bc89b8b2
+- **Implementation Commit SHA**: d0b05ca5e6686127ef4892d48956deae8c314d7b
 
 ---
 
